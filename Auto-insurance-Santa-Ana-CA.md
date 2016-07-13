@@ -1,0 +1,16 @@
+Invest in auto insurance Santa Ana CA, today and reap the benefits when the time comes. Santa Ana is the second most populous city of Orange County. With a large population comes heavy traffic. Heavier the traffic, higher the chances of being involved in an accident. This should be reason enough for you to consider auto insurance.
+
+**Operating as an Independent Agency** 
+However, as per the state of California, auto insurance is mandatory. So these are the two crucial reasons why you need auto insurance. We have a 45 years of experience in the insurance niche. It’s a long time and thus, we know how this market works and what people want. We work as an independent agency, this means that we are not working for a single insurance company.
+Thus, we don’t advertise a set number of insurance packages. In fact, we are free to shop for insurances from different companies on your behalf. We can, therefore, get you a highly customized car insurance Santa Ana CA, that is exactly as per your requirements. It saves you from unnecessary insurance coverage along with the extra unnecessary cost.
+
+**Difference between cheap and low cost Auto Insurance Santa Ana CA**
+If you are looking for a low cost insurance package, we can offer you that. However, you need to understand the difference between cheap and low cost. A cheap insurance is the one that only fulfills the insurance requirements of the state. A low cost [auto insurance Santa Ana CA](http://promaxinsuranceagency.com/auto-insurance-santa-ana-ca/), on the other hand is an insurance coverage that provides optimum insurance coverage and is not very expensive. It is not the cheapest, but is adequate. So when the time comes you don’t have to worry, whether or not your insurance cover the repair costs and the medical bills.
+Since California follows the “at fault” system you cannot rely on the cheapest insurance out there. We clearly understand that the bills can be huge and that is why force you to not go for the cheapest option. Having said that, we do understand the need for a low cost insurance and that is why we offer huge discounts if you get multiple insurances through us. We also offer health and home insurance among others.
+If you are getting car insurance Santa Ana CA, along with the health insurance through us, we offer you workable discounts. In case of an accident, our health insurance package will take care of medical bills and thus you won’t need a comprehensive auto insurance. So we offer great discounts on the car insurance. Combined, these two insurance packages prove to be less costly overall.
+
+**Clean Driving Record gets you Cheap Auto Insurance** 
+A clean driving record is another thing that we highly appreciate and reward. We understand that a safe driver won’t be claiming damages regularly. **Getting into a relationship with such a client means that it’s not very costly for us. Realizing this, we don’t claim all the profit for ourselves, rather we make sure that our client is rewarded for a clean driving record**. If you have a clean driving record, we will offer [car insurance Santa Ana CA](http://promaxinsuranceagency.com/auto-insurance-santa-ana-ca/), at way more competitive rates than anywhere else in the whole of Santa Ana.
+
+For more visit us,
+Website : [http://promaxinsuranceagency.com/](http://promaxinsuranceagency.com/)
